@@ -1,43 +1,180 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="./css/all.min.css" />
-    <link rel="stylesheet" href="./css/bootstrap.min.css" />
-    <link rel="stylesheet" href="./css/style.css" />
-  </head>
-  <body>
 
-<div class="container">
-<div class="envelope position-relative ">
-<div class="top position-relative">
+<head>
 
-</div>
-<div class="right position-absolute">
+    <meta charset="UTF-8">
 
-</div>
-<div class="left position-absolute">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-</div>
-<div class="bottom position-absolute">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
 
-</div>
-<div class="message position-absolute d-flex align-content-center justify-content-center"><p class="fs-3 d-inline-block ">Hello</p></div>
-<div class="controls">
-    <button id="openBtn" class="btn open-btn">Open</button>
-<button id="closeBtn" class="btn close-btn">Close</button>
-</div>
-</div>
-</div>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="./css/all.min.css">
 
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
 
+    <title>Love Letter ❤️</title>
 
-    
-    <script src="./js/script.js"></script>
+</head>
+
+<body>
+
+    <!-- Animated Hearts -->
+
+    <div class="hearts">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <div class="container">
+
+        <!-- Envelope -->
+
+        <div class="envelope">
+
+            <!-- Letter -->
+
+            <div class="message">
+
+                <div class="text-center w-100">
+
+                    <h2>❤️ My Love ❤️</h2>
+
+                    <p>
+                        Every moment with you is my favorite memory.
+                        <br>
+                        Thank you for making my life brighter,
+                        happier, and full of love.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Flap -->
+
+            <div class="top"></div>
+
+            <!-- Left -->
+
+            <div class="left"></div>
+
+            <!-- Right -->
+
+            <div class="right"></div>
+
+            <!-- Bottom -->
+
+            <div class="bottom"></div>
+
+        </div>
+
+        <!-- Buttons -->
+
+        <div class="controls">
+
+            <button id="openBtn" class="btn open-btn">
+
+                <i class="fa-solid fa-envelope-open me-2"></i>
+
+                Open
+
+            </button>
+
+            <button id="closeBtn" class="btn close-btn">
+
+                <i class="fa-solid fa-lock me-2"></i>
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Password Page -->
+
+    <div class="pass-page d-none position-fixed top-50 start-50 translate-middle text-center shadow-lg">
+
+        <h3 class="mb-4">
+
+            Enter Our Special Date ❤️
+
+        </h3>
+
+        <input
+            id="dateInput"
+            class="form-control mb-4"
+            type="date">
+
+        <button
+            onclick="checkPass()"
+            class="btn btn-danger w-100">
+
+            Unlock Letter
+
+        </button>
+
+    </div>
+
+    <!-- Wrong Date -->
+
+    <div class="wrong-page d-none position-fixed top-50 start-50 translate-middle text-center text-white shadow-lg p-4">
+
+        <i class="fa-solid fa-heart-crack display-3 mb-3"></i>
+
+        <h3>
+
+            Wrong Date 💔
+
+        </h3>
+
+        <p class="mb-4">
+
+            Try Again...
+
+        </p>
+
+        <button
+            id="try"
+            class="btn btn-light">
+
+            Try Again
+
+        </button>
+
+    </div>
+
+    <!-- Bootstrap -->
+
     <script src="./js/bootstrap.bundle.min.js"></script>
-  </body>
+
+    <!-- Main JS -->
+
+    <script src="./js/script.js"></script>
+
+</body>
+
 </html>
